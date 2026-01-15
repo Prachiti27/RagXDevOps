@@ -1,0 +1,64 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+.env.*
+.venv/
+
+# =========================
+# FastAPI / Uvicorn
+# =========================
+*.log
+uvicorn.log
+
+# =========================
+# Database (local/dev)
+# =========================
+db/
+*.sqlite
+*.db
+
+# =========================
+# Cache / Temp
+# =========================
+.cache/
+.mypy_cache/
+.pytest_cache/
+.pyre/
+.ipynb_checkpoints/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Kubernetes / Secrets
+# =========================
+*.env.yaml
+*.secret.yaml
